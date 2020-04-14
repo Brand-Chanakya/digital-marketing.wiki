@@ -2,10 +2,10 @@ To stay in the race of highly competitive world you need Chanakya techniques, wh
 
 ## **Our Services:**
 
-    * [DIGITAL MARKETING SERVICES](http://brandchanakya.in/digital-marketing-services/)
-    * [GRAPHIC DESIGNING SERVICES](http://brandchanakya.in/graphic-designing-services/)
-    * [BUSINESS CONSULTATION & SUPPORT SERVICE](http://brandchanakya.in/business-consultation-support-services/)
-    * [CREATIVE CONTENT WRITING SERVICES (ENGLISH & HINDI)](http://brandchanakya.in/creative-content-writing-services-english-hindi/)
-    * [EXCELLERATION](http://brandchanakya.in/excelleration/)
-    * [BUSINESS / CORPORATE TRAINING](http://brandchanakya.in/business-corporate-training/)
-    * [SEARCH ENGINE OPTIMIZATION](http://brandchanakya.in/best-seo-company-in-udaipur/)
+    [DIGITAL MARKETING SERVICES](http://brandchanakya.in/digital-marketing-services/)
+    [GRAPHIC DESIGNING SERVICES](http://brandchanakya.in/graphic-designing-services/)
+    [BUSINESS CONSULTATION & SUPPORT SERVICE](http://brandchanakya.in/business-consultation-support-services/)
+    [CREATIVE CONTENT WRITING SERVICES (ENGLISH & HINDI)](http://brandchanakya.in/creative-content-writing-services-english-hindi/)
+    [EXCELLERATION](http://brandchanakya.in/excelleration/)
+    [BUSINESS / CORPORATE TRAINING](http://brandchanakya.in/business-corporate-training/)
+    [SEARCH ENGINE OPTIMIZATION](http://brandchanakya.in/best-seo-company-in-udaipur/)
